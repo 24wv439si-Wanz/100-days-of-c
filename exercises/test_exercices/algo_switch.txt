@@ -1,0 +1,35 @@
+ALGORITHME MENU_PRINCIPAL
+
+DEBUT
+
+    REPETER
+
+        AFFICHER le menu principal
+
+        LIRE le choix de l'utilisateur
+
+        SELON choix FAIRE
+
+            CAS 1 :
+                EXECUTER le processus d'inscription
+
+            CAS 2 :
+                AFFICHER fonctionnalité indisponible
+
+            CAS 3 :
+                AFFICHER fonctionnalité indisponible
+
+            CAS 4 :
+                AFFICHER fonctionnalité indisponible
+
+            CAS 0 :
+                AFFICHER message de fermeture
+
+            AUTRE CAS :
+                AFFICHER choix invalide
+
+        FIN SELON
+
+    JUSQU'A choix = 0
+
+FIN
